@@ -1,0 +1,10 @@
+{
+  "port": 8080,
+  "routes": {
+    "/api/v1/interview/chat-rooms": "/chat-rooms",
+    "/api/v1/interview/chat-rooms/:id": "/chat-rooms/:id",
+    "/api/v1/interview/chat-rooms/:id/questions": "/questions",
+    "/api/v1/interview/chat-rooms/:id/answer": "/messages",
+    "/api/v1/interview/chat-rooms/:id/deactivate": "/chat-rooms/:id"
+  }
+}
